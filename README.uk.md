@@ -3,7 +3,7 @@
 <img src="assets/banner-uk.png" width="100%" alt="Glyph: QR-коди та штрихкоди, які завжди під рукою. Android, працює без інтернету.">
 
 <p align="center">
-  <a href="https://github.com/install-pixel/install-pixell/releases/download/qrcodes-latest/Glyph.apk"><img src="assets/button-uk.png" width="300" alt="Завантажити для Android"></a><br>
+  <a href="https://github.com/install-pixel/glyph/releases/download/qrcodes-latest/Glyph.apk"><img src="assets/button-uk.png" width="300" alt="Завантажити для Android"></a><br>
   <sub>Android 8 або новіший · українська, англійська, польська</sub>
 </p>
 

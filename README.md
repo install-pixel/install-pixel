@@ -3,7 +3,7 @@
 <img src="assets/banner-en.png" width="100%" alt="Glyph: your QR codes and barcodes, always at hand. Android, works offline.">
 
 <p align="center">
-  <a href="https://github.com/install-pixel/install-pixell/releases/download/qrcodes-latest/Glyph.apk"><img src="assets/button-en.png" width="300" alt="Download for Android"></a><br>
+  <a href="https://github.com/install-pixel/glyph/releases/download/qrcodes-latest/Glyph.apk"><img src="assets/button-en.png" width="300" alt="Download for Android"></a><br>
   <sub>Android 8 or newer · English, Ukrainian, Polish</sub>
 </p>
 
